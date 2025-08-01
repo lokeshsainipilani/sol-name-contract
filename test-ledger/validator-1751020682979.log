@@ -1,0 +1,21 @@
+[2025-06-27T10:38:02.980736000Z INFO  solana_test_validator] solana-validator 1.18.26 (src:d9f20e95; feat:3241752014, client:SolanaLabs)
+[2025-06-27T10:38:02.980848100Z INFO  solana_test_validator] Starting validator with: ArgsOs {
+        inner: [
+            "C:\\solana\\bin\\solana-test-validator.exe",
+        ],
+    }
+[2025-06-27T10:38:02.980911600Z WARN  solana_perf] CUDA is disabled
+[2025-06-27T10:38:02.980942000Z INFO  solana_perf] AVX detected
+[2025-06-27T10:38:02.980962400Z INFO  solana_perf] AVX2 detected
+[2025-06-27T10:38:03.004058200Z INFO  solana_faucet::faucet] Faucet started. Listening on: 0.0.0.0:9900
+[2025-06-27T10:38:03.004120100Z INFO  solana_faucet::faucet] Faucet account address: 3zE5bx2wTdZHHGszG1bSPHeYBTuo8AXCA6zaiLnBZ9HC
+[2025-06-27T10:38:03.005180300Z INFO  solana_validator::admin_rpc_service] started admin rpc service!
+[2025-06-27T10:38:03.008154800Z INFO  solana_test_validator] Feature for 41tVp5qR1XwWRt5WifvtSQyuxtqQWJgEK8w91AtBqSwP deactivated
+[2025-06-27T10:38:03.076603800Z INFO  solana_ledger::blockstore] Opening blockstore at "test-ledger\\rocksdb"
+[2025-06-27T10:38:03.078627500Z WARN  solana_ledger::blockstore_db] Unable to detect Rocks columns: Error { message: "IO error: No such file or directory: Failed to open NewSequentialFiletest-ledger\\rocksdb/CURRENT: The system cannot find the file specified.\r\n" }
+[2025-06-27T10:38:05.865644400Z INFO  solana_ledger::blockstore] Opening blockstore done; blockstore open took 2.8s
+[2025-06-27T10:38:05.884043000Z INFO  solana_metrics::metrics] metrics disabled: environment variable not found
+[2025-06-27T10:38:05.884263100Z INFO  solana_metrics::metrics] datapoint: shred_insert_is_full total_time_ms=1i slot=0i last_index=31i num_repaired=0i num_recovered=0i
+[2025-06-27T10:38:05.988456700Z ERROR solana_ledger::blockstore] tar stdout: 
+[2025-06-27T10:38:05.988478600Z ERROR solana_ledger::blockstore] tar stderr: tar: Can't launch external program: bzip2
+    
